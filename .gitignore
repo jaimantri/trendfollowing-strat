@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cached market data (regenerable by running data.py)
+prices.csv
+stocks_pit_cache.csv
+futures_extra.csv
+
+# Temporary render images
+_*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
