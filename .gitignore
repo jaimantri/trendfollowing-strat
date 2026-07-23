@@ -3,10 +3,8 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Cached market data (regenerable by running data.py)
-prices.csv
+# Large regenerable cache (~47MB) — rebuilt automatically by stocks_pit_test.py
 stocks_pit_cache.csv
-futures_extra.csv
 
 # Temporary render images
 _*.png

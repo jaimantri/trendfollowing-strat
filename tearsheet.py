@@ -49,7 +49,7 @@ def header(fig, title, num=None):
     ax = fig.add_axes([0, 0.952, 1, 0.048]); ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
     ax.add_patch(Rectangle((0, 0), 1, 1, color=NAVY))
     ax.text(0.045, 0.5, title, color="white", size=13.5, weight="bold", va="center")
-    ax.text(0.955, 0.5, "Trend + SPY Blend", color="#9cb6d4", size=8.5, va="center", ha="right")
+    ax.text(0.955, 0.5, "Aarav Mantri", color="#cdddf0", size=9.5, weight="bold", va="center", ha="right")
     fax = fig.add_axes([0, 0, 1, 0.028]); fax.axis("off")
     fax.plot([0.045, 0.955], [0.85, 0.85], color="#dde4ec", lw=0.8)
     fax.text(0.045, 0.4, "Aarav Mantri   •   Backtest Performance Report (simulated)", size=7.3, color="#9aa5b1")

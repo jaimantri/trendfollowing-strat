@@ -1,0 +1,9 @@
+# Core backtest + report stack
+pandas
+numpy
+yfinance
+matplotlib
+
+# Optional — only needed for convert_to_pdf.py (WRITEUP.md -> PDF)
+markdown
+xhtml2pdf
